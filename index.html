@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SARK Monitor</title>
+<meta name="description" content="Prehľad legislatívy a vedy o kanabise: EÚ, Slovensko a svet.">
+<style>
+:root{--bg:#f6f5f0;--card:#fff;--ink:#1b2a22;--mute:#5d6b63;--line:#e3e1d8;--green:#2f6b4f;--greenbg:#e4f0e9;--red:#b3341f;--redbg:#fbe9e5;--amb:#9a6200;--ambbg:#fdf1d8;--blue:#1f5a8a;--bluebg:#e3eef7}
+@media (prefers-color-scheme:dark){:root{--bg:#121714;--card:#1b231e;--ink:#e8efe9;--mute:#9fb0a6;--line:#2b362f;--green:#7fd1a4;--greenbg:#22392d;--red:#ff9a86;--redbg:#3d211c;--amb:#f0c164;--ambbg:#3a2f14;--blue:#8cc4ee;--bluebg:#1b3042}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:20px 16px 8px;max-width:760px;margin:0 auto}
+h1{margin:0;font-size:22px}
+.sub{color:var(--mute);font-size:14px;margin-top:2px}
+.warn{max-width:728px;margin:8px auto 0;padding:8px 12px;background:var(--ambbg);color:var(--ink);border-radius:10px;font-size:13.5px}
+.tabs,.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 16px;max-width:760px;margin:0 auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+button{font:inherit;cursor:pointer}
+.tab{flex:none;border:0;background:none;color:var(--mute);padding:8px 4px;margin-right:12px;border-bottom:2px solid transparent;font-weight:600}
+.tab[aria-selected=true]{color:var(--green);border-color:var(--green)}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:999px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--green);color:var(--bg);border-color:var(--green)}
+.search{max-width:760px;margin:0 auto;padding:4px 16px}
+.search input{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+main{max-width:760px;margin:0 auto;padding:8px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.badge{padding:2px 8px;border-radius:999px;font-weight:700;font-size:12px}
+.b-vysoka{background:var(--redbg);color:var(--red)}
+.b-stredna{background:var(--ambbg);color:var(--amb)}
+.b-nizka{background:var(--greenbg);color:var(--green)}
+.reg{background:var(--bluebg);color:var(--blue)}
+.card h3{margin:2px 0 6px;font-size:17px;line-height:1.3}
+.card p{margin:6px 0}
+.impact{background:var(--greenbg);border-radius:10px;padding:8px 10px;font-size:14.5px}
+.caveat{background:var(--ambbg);border-radius:10px;padding:8px 10px;font-size:14.5px;margin-top:6px}
+.lbl{font-weight:700}
+a{color:var(--blue)}
+.empty{color:var(--mute);text-align:center;padding:36px 12px}
+.dl{display:flex;gap:12px;align-items:flex-start}
+.dl .d{flex:none;min-width:84px;font-weight:700;color:var(--green)}
+.week summary{cursor:pointer;font-weight:700}
+.note{font-size:12.5px;color:var(--mute);margin-top:18px}
+</style>
+</head>
+<body>
+<header>
+<h1>SARK Monitor</h1>
+<div class="sub">Legislatíva a veda o kanabise: EÚ, Slovensko, svet</div>
+<div class="sub" id="upd"></div>
+</header>
+<div class="warn">Automaticky zostavený prehľad. Pred použitím alebo citovaním overte údaje v uvedenom zdroji.</div>
+<div class="tabs" role="tablist" id="tabs">
+<button class="tab" role="tab" aria-selected="true" data-t="news">Novinky</button>
+<button class="tab" role="tab" aria-selected="false" data-t="weekly">Týždenné prehľady</button>
+<button class="tab" role="tab" aria-selected="false" data-t="deadlines">Termíny</button>
+</div>
+<div class="chips" id="chips"></div>
+<div class="search"><input id="q" type="search" placeholder="Hľadať (napr. CBD, IARC, NPL)" aria-label="Hľadať"></div>
+<main id="out"><div class="empty">Načítavam…</div></main>
+<script>
+(function(){
+var REGIONS=["Všetko","EÚ","Slovensko","Česko a okolie","Svet","Veda","Médiá"];
+var state={tab:"news",region:"Všetko",q:"",items:[],deadlines:[],ready:false,failed:false};
+var out=document.getElementById("out");
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function safeUrl(u){return typeof u==="string"&&/^https:\/\//.test(u)?u:null}
+function fmt(d){if(!d)return"";var x=new Date(d);return isNaN(x)?String(d):x.toLocaleDateString("sk-SK",{day:"numeric",month:"numeric",year:"numeric"})}
+function impKey(s){s=(s||"").toLowerCase();return s.indexOf("vys")===0?"vysoka":s.indexOf("str")===0?"stredna":"nizka"}
+function impLabel(k){return k==="vysoka"?"Vysoká dôležitosť":k==="stredna"?"Stredná":"Nízka"}
+function link(it){var u=safeUrl(it.sourceUrl);if(!u)return null;var a=el("a",null,"Zdroj: "+(it.sourceName||"otvoriť"));a.href=u;a.target="_blank";a.rel="noopener noreferrer";return a}
+var chips=document.getElementById("chips");
+REGIONS.forEach(function(r){var b=el("button","chip",r);b.setAttribute("aria-pressed",r==="Všetko");b.onclick=function(){state.region=r;[].forEach.call(chips.children,function(c){c.setAttribute("aria-pressed",c.textContent===r)});render()};chips.appendChild(b)});
+[].forEach.call(document.querySelectorAll(".tab"),function(t){t.onclick=function(){state.tab=t.dataset.t;[].forEach.call(document.querySelectorAll(".tab"),function(x){x.setAttribute("aria-selected",x===t)});chips.style.display=state.tab==="news"?"flex":"none";render()}});
+document.getElementById("q").oninput=function(e){state.q=e.target.value.toLowerCase();render()};
+function card(it){
+  var c=el("article","card"),m=el("div","meta"),k=impKey(it.importance);
+  m.appendChild(el("span","badge b-"+k,impLabel(k)));
+  if(it.region)m.appendChild(el("span","badge reg",it.region));
+  if(it.date)m.appendChild(el("span",null,fmt(it.date)));
+  c.appendChild(m);
+  c.appendChild(el("h3",null,it.title||"(bez názvu)"));
+  if(it.summary)c.appendChild(el("p",null,it.summary));
+  if(it.caveat){var cv=el("div","caveat");cv.appendChild(el("span","lbl","Limity a kontext: "));cv.appendChild(document.createTextNode(it.caveat));c.appendChild(cv)}
+  if(it.impact){var im=el("div","impact");im.style.marginTop="8px";im.appendChild(el("span","lbl","Čo to znamená pre SARK a Green Sisters: "));im.appendChild(document.createTextNode(it.impact));c.appendChild(im)}
+  var l=link(it);if(l){var p=el("p");p.style.fontSize="14px";p.appendChild(l);c.appendChild(p)}
+  return c;
+}
+function matches(it){
+  if(state.region!=="Všetko"&&it.region!==state.region)return false;
+  if(!state.q)return true;
+  return [it.title,it.summary,it.impact,it.region,it.sourceName].join(" ").toLowerCase().indexOf(state.q)>=0;
+}
+function byDateDesc(a,b){return String(b.date).localeCompare(String(a.date))}
+function render(){
+  out.textContent="";
+  if(!state.ready){out.appendChild(el("div","empty",state.failed?"Dáta sa nepodarilo načítať. Skúste obnoviť stránku.":"Načítavam…"));return}
+  if(state.tab==="news"){
+    var list=state.items.filter(function(i){return i.kind!=="weekly"&&matches(i)}).sort(byDateDesc);
+    if(!list.length){out.appendChild(el("div","empty","Nič sa nenašlo."));return}
+    list.forEach(function(i){out.appendChild(card(i))});
+  }else if(state.tab==="weekly"){
+    var w=state.items.filter(function(i){return i.kind==="weekly"}).sort(byDateDesc);
+    if(!w.length){out.appendChild(el("div","empty","Prvý týždenný prehľad pribudne v pondelok ráno."));return}
+    w.forEach(function(i){
+      var d=el("details","card week");d.appendChild(el("summary",null,(i.title||"Týždenný prehľad")+" ("+fmt(i.date)+")"));
+      if(i.summary){var p=el("p",null,i.summary);p.style.whiteSpace="pre-wrap";d.appendChild(p)}
+      var l=link(i);if(l){var q=el("p");q.appendChild(l);d.appendChild(q)}
+      out.appendChild(d);
+    });
+  }else{
+    var ds=state.deadlines.slice().sort(function(a,b){return String(a.date).localeCompare(String(b.date))});
+    if(!ds.length){out.appendChild(el("div","empty","Blížiace sa termíny sa zobrazia tu."));return}
+    ds.forEach(function(x){var c=el("div","card dl");c.appendChild(el("div","d",fmt(x.date)));var b=el("div");b.appendChild(el("div",null,x.title||""));if(x.note)b.appendChild(el("div","sub",x.note));var l=link(x);if(l)b.appendChild(l);c.appendChild(b);out.appendChild(c)});
+  }
+  out.appendChild(el("div","note","Automatický monitoring. Pred zverejnením vždy overte údaj v primárnom zdroji."));
+}
+render();
+fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+  state.items=Array.isArray(d.items)?d.items:[];state.deadlines=Array.isArray(d.deadlines)?d.deadlines:[];
+  if(d.updated)document.getElementById("upd").textContent="Naposledy aktualizované: "+fmt(d.updated);
+  state.ready=true;render();
+}).catch(function(){state.ready=true;state.failed=true;render()});
+})();
+</script>
+</body>
+</html>

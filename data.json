@@ -1,0 +1,137 @@
+{
+  "updated": "2026-12-05",
+  "items": [
+    {
+      "id": "iarc-2026-12-04",
+      "kind": "alert",
+      "date": "2026-12-04",
+      "region": "Veda",
+      "importance": "vysoka",
+      "title": "IARC (WHO): fajčenie kanabisu je pravdepodobne karcinogénne (skupina 2A)",
+      "summary": "Medzinárodná agentúra pre výskum rakoviny pri WHO oznámila 4. 12. 2026, že pracovná skupina zaradila fajčenie kanabisu medzi pravdepodobné karcinogény pre ľudí (skupina 2A). Hodnotenie prebehlo v Lyone 3.–10. 11. 2026 a súhrn vyšiel v The Lancet Oncology (Samet a kol.). Dôkazy u ľudí sú obmedzené (nádory zárodočných buniek semenníkov) a mechanistické dôkazy silné. Fajčenie kanabisu zmiešaného s tabakom sa považuje za karcinogénne (skupina 1), lebo tabak je v nej už zaradený. Úplné hodnotenie (zv. 143) vyjde o 12–16 mesiacov.",
+      "caveat": "IARC hodnotí nebezpečnosť (hazard), nie veľkosť rizika. Hodnotilo sa spaľovanie a vdychovanie sušených kvetov a živice. Oleje, extrakty a syntetické produkty nehodnotili, takže CBD výrobky sa v tomto hodnotení nenachádzajú. Dôkazy zo zvieracích štúdií boli nedostatočné.",
+      "impact": "Očakávajte mediálnu a politickú reakciu, aj argumenty proti liberalizácii. Pre SARK sa núka krátka analýza „čo klasifikácia 2A znamená a čo nie“, vrátane zdôraznenia, že sa týka fajčenia a nie CBD výrobkov či regulovaného predaja. Pre Green Sisters: pripravte jednoduchú odpoveď pre zákazníkov a zamestnancov v predajniach.",
+      "sourceUrl": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking",
+      "sourceName": "IARC (WHO), tlačová správa a Lancet Oncology"
+    },
+    {
+      "id": "2026-12-05-us-hemp-ban-11-12",
+      "kind": "alert",
+      "date": "2026-12-05",
+      "region": "Svet",
+      "importance": "vysoka",
+      "title": "USA: zákaz hemp THC produktov sa blíži, účinnosť 11. 12. 2026",
+      "summary": "Zákaz syntetických a laboratórne konvertovaných kanabinoidov v hemp produktoch platí od 12. 11. 2026. Nová definícia hemp (celkové THC, limit 0,4 mg THC na obal) sa po schválenej a podpísanej odsunutej účinnosti posúva z 12. 11. na 11. 12. 2026. V Kongrese prebiehajú snahy o ďalší odklad alebo o nový regulačný rámec.",
+      "caveat": "Zdrojmi sú najmä americké právnické kancelárie a obchodné médiá. Aktuálny stav rokovaní v Kongrese pred 11. 12. som neoverila. Rozdiel medzi CBD a THC produktmi: samotné CBD spadá do definície hemp, ale plnospektrálne produkty nad limit THC by boli zasiahnuté.",
+      "impact": "Americký precedens, ako rýchlo sa dá zmeniť pravidlá pre produkty z konope. Vhodný príklad do advokačných materiálov o potrebe jasného a predvídateľného rámca pre CBD a hemp v EÚ.",
+      "sourceUrl": "https://www.akerman.com/en/perspectives/congress-approves-one-month-delay-of-federal-hemp-thc-restrictions.html",
+      "sourceName": "Akerman LLP"
+    },
+    {
+      "id": "2026-12-03-osn-cnd-obnovene-zasadnutie",
+      "kind": "alert",
+      "date": "2026-12-03",
+      "region": "Svet",
+      "importance": "stredna",
+      "title": "OSN: obnovené 69. zasadnutie CND (3.–4. 12., Viedeň)",
+      "summary": "Komisia OSN pre omamné látky mala 3.–4. 12. 2026 obnovené zasadnutie, časť spoločne s komisiou pre trestnú justiciu. Podľa UNODC ide o jednodňové koncoročné zasadnutia o administratívnych a rozpočtových otázkach. Kéňa v rozprave potvrdila podporu UNODC. Hlasovanie o kanabise som medzi témami nenašla. Výsledky zasadnutia ešte neboli zverejnené. Nasleduje prvé medzizasadnutie CND (tematické diskusie) 7.–9. 12.",
+      "caveat": "Závery o výsledkoch zasadnutia som nenašla, poznámka UNODC a správa o zasadnutí vyjdu neskôr.",
+      "impact": "Sledujte tematické diskusie 7.–9. 12. a správu o zasadnutí. Odporúčania WHO k látkam CND tento rok potvrdila v marci.",
+      "sourceUrl": "https://www.unodc.org/unodc/en/commissions/CND/events.html",
+      "sourceName": "UNODC"
+    },
+    {
+      "id": "2026-09-21-efsa-cbd-pozitivne-stanovisko",
+      "kind": "alert",
+      "date": "2026-09-21",
+      "region": "EÚ",
+      "importance": "vysoka",
+      "title": "EFSA: prvé pozitívne stanovisko k CBD ako novel food",
+      "summary": "EFSA vydala prvé pozitívne bezpečnostné stanovisko k CBD ako novel food (žiadosť Chanelle McCoy, syntetické CBD). Za bezpečné ho považuje pre dospelých nad 25 rokov, okrem ľudí užívajúcich lieky a tehotných a dojčiacich žien. Podľa NutraIngredients ide o príjem do 2 mg denne. O povolení musí ešte rozhodnúť Európska komisia spolu s členskými štátmi.",
+      "caveat": "Ide o jednu žiadosť a syntetické CBD, nie o plošné povolenie CBD. Dávka 2 mg denne je podľa odborníkov komerčne nízka. Stanovisko je staršie ako 30 dní, ale pre pilotný prehľad ho zaraďujem, lebo rozhodnutie Komisie stále čaká.",
+      "impact": "Rozhodnutie Komisie bude zásadné pre legálny predaj CBD potravín a doplnkov v EÚ vrátane Slovenska. Námet pre SARK: analýza, čo by znamenal limit 2 mg pre trh a ako sa líši od prístupu v iných krajinách.",
+      "sourceUrl": "https://www.nutraingredients.com/Article/2026/09/21/important-turning-point-for-cbd-as-efsa-publishes-first-positive-safety-opinion/",
+      "sourceName": "NutraIngredients"
+    },
+    {
+      "id": "2026-09-03-uk-fsa-cbd",
+      "kind": "alert",
+      "date": "2026-09-03",
+      "region": "Svet",
+      "importance": "stredna",
+      "title": "Británia: FSA odporúča povoliť prvé CBD novel food produkty",
+      "summary": "Britská Food Standards Agency predložila ministrom odporúčanie povoliť prvé tri žiadosti o CBD novel food (čistota aspoň 98 %, pre dospelých, najviac 10 mg denne). Konečné rozhodnutia prijmú ministri.",
+      "caveat": "Konečné rozhodnutie ministrov v čase prehľadu som neoverila. Staršie ako 30 dní.",
+      "impact": "Zaujímavý kontrast: EFSA 2 mg denne, Británia navrhuje 10 mg. Dobrá téma pre porovnávaciu analýzu SARK o regulácii CBD potravín.",
+      "sourceUrl": "https://www.gov.uk/government/publications/food-standards-agency-september-2026-board-meeting/cbd-novel-food-applications-recommendations-to-ministers-on-first-authorisations",
+      "sourceName": "gov.uk, Food Standards Agency"
+    },
+    {
+      "id": "2026-10-06-sk-zakon-npl-2-citanie",
+      "kind": "alert",
+      "date": "2026-10-06",
+      "region": "Slovensko",
+      "importance": "stredna",
+      "title": "Slovensko: zákon o nových psychoaktívnych látkach v 2. čítaní",
+      "summary": "Poslanci NR SR posunuli 6. 10. 2026 do druhého čítania návrh zákona o nových psychoaktívnych látkach z dielne ministerstva zdravotníctva. Zavádza generický model zaraďovania, skupiny látok pokrývajúce „nabité formy“ a zákaz všetkého nakladania vrátane držby bez rozlíšenia množstva.",
+      "caveat": "Zdroj (TASR) neuvádza dátum účinnosti ani nespomína konope, CBD či HHC. Stav po 2. čítaní (3. čítanie, schválenie) som neoverila.",
+      "impact": "Treba prečítať znenie a prílohy, či generický model nezasiahne semisyntetické kanabinoidy. Overte stav v NR SR a v Slov-Lex.",
+      "sourceUrl": "https://www.teraz.sk/import/do-2-citania-presiel-zakon-ma-pos/997615-clanok.html",
+      "sourceName": "TASR (teraz.sk)"
+    },
+    {
+      "id": "2026-04-01-de-ekocan-2-sprava",
+      "kind": "alert",
+      "date": "2026-04-01",
+      "region": "Česko a okolie",
+      "importance": "stredna",
+      "title": "Nemecko: druhá hodnotiaca správa EKOCAN k čiastočnej legalizácii (kontext)",
+      "summary": "Výskumný projekt EKOCAN predstavil 1. 4. 2026 druhú priebežnú správu o hodnotení zákona o rekreačnom konope. Nemecké ministerstvá a splnomocnenec pre drogy v reakcii hovoria o naliehavej potrebe zásahu. Podľa správy sa dovoz lekárskeho konope medzi rokmi 2024 a 2025 zvýšil o 198 % a pestovateľské združenia zatiaľ potenciál nenaplnili. Podiel mladistvých konzumentov od roku 2019 klesá.",
+      "caveat": "Správa je staršia ako 30 dní. Za posledný mesiac som nenašla nič významnejšie z Nemecka, vývoj v lekárskom konope (obmedzenia, súdne spory) treba sledovať.",
+      "impact": "Dôležitý európsky dôkaz o dôsledkoch čiastočnej legalizácie, použiteľný v oboch smeroch debaty. Námet pre SARK: spravodlivé zhrnutie výsledkov EKOCAN.",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26",
+      "sourceName": "Bundesministerium für Gesundheit"
+    },
+    {
+      "id": "2026-01-01-cz-konope-kontext",
+      "kind": "alert",
+      "date": "2026-01-01",
+      "region": "Česko a okolie",
+      "importance": "stredna",
+      "title": "Česko: od 1. 1. 2026 zmiernené pravidlá pre konope (kontext)",
+      "summary": "Podľa viacerých zdrojov dospelí od 21 rokov môžu v Česku od 1. 1. 2026 pestovať doma do 3 rastlín a držať do 100 g doma a 25 g na verejnosti. Maloobchodný predaj rekreačného kanabisu povolený nie je. Predaj CBD, kratomu a HHC spadá od roku 2025 pod zákon o návykových látkach a vyžaduje licenciu ministerstva zdravotníctva.",
+      "caveat": "Zdroje sa rozchádzajú: právna kancelária Arrows uvádza, že pestovanie alebo držanie konope s THC nad 1 % zostáva v roku 2026 trestné. Presné znenie treba overiť v zbierke zákonov (novela trestného zákonníka č. 270/2025 Sb.). Nejde o novinku tohto týždňa.",
+      "impact": "Najbližší sused a príklad kompromisného modelu bez trhu. Vhodné pre porovnanie v materiáloch SARK a pre vysvetlenie zákazníkom z príhraničia.",
+      "sourceUrl": "https://www.expats.cz/czech-news/article/inside-czechia-s-2026-cannabis-laws-how-much-can-you-legally-grow-and-possess",
+      "sourceName": "Expats.cz"
+    },
+    {
+      "id": "weekly-2026-12-05",
+      "kind": "weekly",
+      "date": "2026-12-05",
+      "title": "Pilotný týždenný prehľad",
+      "summary": "TOP VECI\n1. IARC (WHO) 4. 12.: fajčenie kanabisu je pravdepodobne karcinogénne (2A). Dôležitosť vysoká.\n2. USA: nová definícia hemp s limitom 0,4 mg THC na obal platí od 11. 12. 2026, v Kongrese sa hľadá odklad alebo regulácia. Dôležitosť vysoká.\n3. EÚ: EFSA vydala prvé pozitívne stanovisko k CBD (2 mg denne), čaká sa na rozhodnutie Komisie. Dôležitosť vysoká.\n4. Slovensko: zákon o nových psychoaktívnych látkach prešiel do 2. čítania (6. 10.), treba skontrolovať dopad na kanabinoidy. Dôležitosť stredná.\n\nEÚ\n• EFSA a CBD ako novel food (21. 9.), čaká sa na Komisiu a členské štáty.\n\nSLOVENSKO\n• Zákon o NPL v 2. čítaní (6. 10.). Účinnosť a dopad na kanabinoidy v zdroji neuvedené.\n\nČESKO A OKOLIE\n• Česko: zmiernené pravidlá od 1. 1. 2026, zdroje sa v detailoch rozchádzajú.\n• Nemecko: správa EKOCAN z 1. 4. 2026.\n\nSVET\n• USA: hemp ban 11. 12.\n• Británia: FSA odporúča povoliť prvé CBD produkty (10 mg denne).\n\nVEDA\n• IARC skupina 2A pre fajčenie kanabisu (limity: hodnotí nebezpečnosť, nie riziko, a netýka sa extraktov a CBD).\n\nČO SOM NEOVERILA\n• Stav 3. čítania slovenského zákona o NPL a jeho dátum účinnosti.\n• Aktuálne rokovania v Kongrese o odklade hemp ban.\n• Stav rozhodnutia Komisie o CBD a rozhodnutia britských ministrov.\n• Švajčiarsko, Thajsko, Kanada, Latinská Amerika: v tomto pilote som ich nepokryla dostatočne.\n• Rozpory v zdrojoch o českej úprave.",
+      "sourceUrl": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking",
+      "sourceName": "IARC (WHO)"
+    }
+  ],
+  "deadlines": [
+    {
+      "date": "2026-12-07",
+      "title": "OSN: 1. medzizasadnutie CND, tematické diskusie (7.–9. 12., Viedeň)",
+      "note": "Prezéncia vo Viedni.",
+      "sourceUrl": "https://www.unodc.org/unodc/en/commissions/CND/events.html"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "USA: účinnosť novej definície hemp (0,4 mg THC na obal)",
+      "note": "Po odklade z 12. 11. V Kongrese sa rokuje o ďalšom odklade alebo regulácii.",
+      "sourceUrl": "https://www.akerman.com/en/perspectives/congress-approves-one-month-delay-of-federal-hemp-thc-restrictions.html"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Slovensko: účinnosť zákona o NPL (dátum neoverený)",
+      "note": "Dátum som v zdrojoch tohto prehľadu nenašla. Skontrolujte v NR SR a v Slov-Lex."
+    }
+  ]
+}
